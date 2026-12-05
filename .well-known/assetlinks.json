@@ -1,1 +1,15 @@
 
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.hackernext.mimoni.twa",
+      "sha256_cert_fingerprints": [
+        "4A:93:00:72:0B:A3:31:20:1B:4E:E1:6E:9B:4D:DE:D5:49:14:08:CD:97:A6:19:99:BF:8F:AC:DE:0A:68:5D:1D"
+      ]
+    }
+  }
+]
